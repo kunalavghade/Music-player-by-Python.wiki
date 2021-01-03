@@ -26,7 +26,9 @@ Features
 To install this module run 
 pip install <Module_Name>
 
-### **Previews**
+***
+
+### Previews
 
 ***
 
