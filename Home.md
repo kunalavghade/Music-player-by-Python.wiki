@@ -13,3 +13,4 @@ Features
 * Album view 
 
 ### Previews
+[[image/1.pag]]
