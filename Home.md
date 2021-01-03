@@ -12,9 +12,29 @@ Features
 * Artist view
 * Album view 
 
-### Previews
+### **Previews**
 
-[[image/Home.png]]
+***
+
+## Home Page
+[[image/home.png]]
+
+***
+
+## All List Window
 [[image/1.png]]
+
+
+***
+
+## Side Bar
 [[image/2.png]]
+
+
+***
+
+Setting Window
 [[image/3.png]]
+
+
+***
