@@ -12,6 +12,20 @@ Features
 * Artist view
 * Album view 
 
+**Module Required** 
+*  TKinter
+*  Pygame
+*  mutagen
+*  time
+*  sqlite3
+*  eyed3
+*  os
+
+
+***
+To install this module run 
+pip install <Module_Name>
+
 ### **Previews**
 
 ***
@@ -33,7 +47,7 @@ Features
 
 ***
 
-Setting Window
+## Setting Window
 [[image/3.png]]
 
 
