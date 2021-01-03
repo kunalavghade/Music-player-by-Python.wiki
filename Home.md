@@ -13,4 +13,3 @@ Features
 * Album view 
 
 ### Previews
-[[Music Player/home.png]]
