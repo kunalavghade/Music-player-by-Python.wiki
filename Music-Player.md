@@ -1,56 +1,87 @@
-### Welcome to the Music-player-by-Python 
 
-This is Music player made by Python 
+# Music Player
 
-Features
-* Play Music
-* play forward / backwards
-* Pause / Unpause
-* Light and dark theme
-* duration visualizing bar and label
-* Find Music
-* Artist view
-* Album view 
+GUI based Music Player Made with Python and Tkinter
 
-**Module Required** 
-*  TKinter
-*  Pygame
-*  mutagen
-*  time
-*  sqlite3
-*  eyed3
-*  os
+### Features
+- Play Music
+- play forward / backwards
+- Pause / Unpause
+- Light and dark theme
+- duration visualizing bar and label
+- Find Music
+- Artist view
+- Album view
+
+### Module Required 
+- TKinter
+- Pygame
+- mutagen
+- time
+- sqlite3
+- eyed3
+- os
 
 
-***
-To install this module run 
-pip install <Module_Name>
 
-***
+## Installation
 
-### Previews
 
-***
+To Install necessary Librarys for this project run.
 
-## Home Page
+Note: Python 3.8 or greater verion is required.
+
+```bash
+pip install Pygame
+```
+
+```bash
+pip install mutagen
+```
+
+```bash
+pip install sqlite3
+```    
+
+```bash
+pip install eyed3
+```
+    
+## Run Locally
+
+Clone the project
+
+```bash
+  git clone https://github.com/kunalavghade/iMart.git
+```
+
+Go to the project directory
+
+```bash
+  cd iMart
+```
+
+Inside iMart folder click on GroveMusic.py or run
+```bash
+  GroveMusic.py
+```
+
+## Screenshots
+
+### Home Page
 [[image/home.png]]
 
-***
 
-## All List Window
+### All List Window
 [[image/1.png]]
 
 
-***
 
-## Side Bar
+### Side Bar
 [[image/2.png]]
 
 
-***
-
-## Setting Window
+### Setting Window
 [[image/3.png]]
 
 
-***
